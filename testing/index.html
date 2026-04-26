@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nabeel Haque | Portfolio</title>
+    <meta name="description" content="Portfolio website of Nabeel Haque — student, creator, and aspiring developer from Krypton Public School.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="loader-text">Welcome</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Animated Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">NH<span class="logo-dot">.</span></a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#hobbies" class="nav-link" data-section="hobbies">Hobbies</a>
+                <a href="#artworks" class="nav-link" data-section="artworks">Artworks</a>
+                <a href="#education" class="nav-link" data-section="education">Education</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#blog" class="nav-link" data-section="blog">Blog</a>
+                <a href="#resume" class="nav-link" data-section="resume">Resume</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-content">
+            <div class="hero-badge animate-in">
+                <span class="badge-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-title animate-in">
+                <span class="hero-greeting">Hi, I'm</span>
+                <span class="hero-name">Nabeel<br>Haque</span>
+            </h1>
+            <p class="hero-subtitle animate-in">
+                Student • Creator • Innovator
+            </p>
+            <p class="hero-description animate-in">
+                A passionate student at <strong>Krypton Public School</strong>, exploring the world of technology, creativity, and endless possibilities.
+            </p>
+            <div class="hero-cta animate-in">
+                <a href="#about" class="btn btn-primary">
+                    <span>Discover More</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-visual animate-in">
+            <div class="hero-avatar-wrapper">
+                <div class="avatar-ring"></div>
+                <div class="avatar-ring ring-2"></div>
+                <div class="hero-avatar">
+                    <img src="Snapchat-1885811571.jpg" alt="Nabeel Haque" class="avatar-photo">
+                </div>
+            </div>
+            <div class="floating-card card-1">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span>Student</span>
+            </div>
+            <div class="floating-card card-2">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                <span>Creator</span>
+            </div>
+            <div class="floating-card card-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                <span>Innovator</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">01 — About Me</span>
+                <h2 class="section-title">Getting to know <span class="gradient-text">Nabeel</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a curious and driven student with a passion for learning new things every day. Whether it's diving into coding, Making my imaginations into Arts, and working on creative projects.<br>I believe in making the most of every opportunity.
+                    </p>
+                    <p>
+                        Currently studying at <strong>Krypton Public School</strong>, I'm building a strong foundation in academics while exploring my interests in technology and innovation. I love solving problems and turning ideas into reality.
+                    </p>
+                    <p>
+                        When I'm not studying, you'll find me experimenting with new projects, reading about the latest in tech, or brainstorming the next big idea. I believe that learning never stops, and every challenge is an opportunity to grow.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/></svg>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label">School</span>
+                            <span class="stat-value">Krypton Public School</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M20.5 7.5L12 12"/></svg>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label">Focus</span>
+                            <span class="stat-value">Technology & Innovation</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label">Passion</span>
+                            <span class="stat-value">Learning & Creating</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <div class="stat-info">
+                            <span class="stat-label">Goal</span>
+                            <span class="stat-value">Making a Difference</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">02 — Skills & Interests</span>
+                <h2 class="section-title">What I'm <span class="gradient-text">good at</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building interactive websites with HTML, CSS, and JavaScript</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Computer Science</h3>
+                    <p>Understanding algorithms, data structures, and programming concepts</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 70%"></div>
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.992 6.012 17.5 2 12 2Z"/></svg>
+                    </div>
+                    <h3>Art</h3>
+                    <p>Expressing creativity through drawing, sketching, and visual media</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                    </div>
+                    <h3>Creative Design</h3>
+                    <p>Designing visually appealing graphics and user interfaces</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 65%"></div>
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                    </div>
+                    <h3>Music</h3>
+                    <p>Finding harmony in rhythm, vocals, and musical composition</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <h3>Communication</h3>
+                    <p>Effective public speaking and collaborative teamwork skills</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 85%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="section hobbies-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">03 — Hobbies</span>
+                <h2 class="section-title">What I love <span class="gradient-text">to do</span></h2>
+            </div>
+            <div class="hobbies-grid">
+                <div class="hobby-card">
+                    <div class="hobby-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                    </div>
+                    <h3>Art</h3>
+                    <p>Expressing creativity through drawing, sketching, and visual design</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Exploring Tech</h3>
+                    <p>Always curious about the latest gadgets, software, and innovations in technology</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+                    </div>
+                    <h3>Programming</h3>
+                    <p>Writing code, solving problems, and building things from scratch</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                    </div>
+                    <h3>Badminton</h3>
+                    <p>Love the fast-paced rallies and the thrill of competitive matches</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                    </div>
+                    <h3>Singing</h3>
+                    <p>Finding joy in music and expressing emotions through vocals</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><line x1="9" y1="8" x2="21" y2="6"/></svg>
+                    </div>
+                    <h3>Guitar</h3>
+                    <p>Strumming chords and learning new songs on the guitar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artworks Section -->
+    <section id="artworks" class="section artworks-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">04 — Artworks</span>
+                <h2 class="section-title">My Creative <span class="gradient-text">Drawings</span></h2>
+            </div>
+            <div class="artworks-wrapper">
+                <button class="scroll-btn prev" id="art-prev" aria-label="Previous">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <div class="artworks-grid">
+                    <div class="art-card">
+                        <img src="574284921_17880785532419775_4901936199293024402_n.webp" alt="Artwork 1">
+                        <div class="art-overlay">
+                            <div class="art-info">
+                                <h3 class="art-title">Sketch</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="art-card">
+                        <img src="652151678_17896892274419775_1235813165102901123_n.webp" alt="Artwork 2">
+                        <div class="art-overlay">
+                            <div class="art-info">
+                                <h3 class="art-title">Portrait</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="art-card">
+                        <img src="653739238_17896944129419775_5782582368239001552_n.webp" alt="Artwork 3">
+                        <div class="art-overlay">
+                            <div class="art-info">
+                                <h3 class="art-title">Illustration</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="art-card">
+                        <img src="573872416_17880769122419775_839041178278853172_n.webp" alt="Artwork 4">
+                        <div class="art-overlay">
+                            <div class="art-info">
+                                <h3 class="art-title">Creative Piece</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="art-card">
+                        <img src="580106166_17881135002419775_8690730875837682465_n.webp" alt="Artwork 5">
+                        <div class="art-overlay">
+                            <div class="art-info">
+                                <h3 class="art-title">Design</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="art-card">
+                        <img src="588406190_17884254801419775_977660488760218597_n.webp" alt="Artwork 6">
+                        <div class="art-overlay">
+                            <div class="art-info">
+                                <h3 class="art-title">Abstract</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="art-card">
+                        <img src="590399092_17884032630419775_1340944276281516874_n.webp" alt="Artwork 7">
+                        <div class="art-overlay">
+                            <div class="art-info">
+                                <h3 class="art-title">Car Art</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="scroll-btn next" id="art-next" aria-label="Next">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">05 — Education</span>
+                <h2 class="section-title">My academic <span class="gradient-text">journey</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">Current</div>
+                        <h3>Krypton Public School</h3>
+                        <p class="timeline-role">Student</p>
+                        <p class="timeline-desc">Pursuing my academics with a strong focus on Science, Mathematics, and Computer Science. Actively participating in school activities, competitions, and extracurricular programs.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">Science</span>
+                            <span class="tag">Mathematics</span>
+                            <span class="tag">Computer Science</span>
+                            <span class="tag">English</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Self-Learning & Online Courses</h3>
+                        <p class="timeline-role">Continuous Learner</p>
+                        <p class="timeline-desc">Supplementing my formal education with online courses and tutorials in web development, programming, and design to stay ahead of the curve.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Future Goals</h3>
+                        <p class="timeline-role">Aspiring Technologist</p>
+                        <p class="timeline-desc">Aiming to pursue higher education in Computer Science or Engineering, with a dream to create technology that makes a positive impact on the world.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">Engineering</span>
+                            <span class="tag">Innovation</span>
+                            <span class="tag">AI & ML</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">06 — Projects</span>
+                <h2 class="section-title">Things I've <span class="gradient-text">built</span></h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card featured">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <h3>Portfolio Website</h3>
+                        <p>My personal portfolio website showcasing my journey, skills, and aspirations. Built with modern web technologies and a focus on stunning design.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                        </div>
+                        <h3>School Project Pages</h3>
+                        <p>Collection of interactive web pages created for various school assignments and presentations.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                                View Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section blog-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">07 — Blog</span>
+                <h2 class="section-title">Latest from <span class="gradient-text">My Journey</span></h2>
+            </div>
+            <div class="blog-container">
+                <article class="blog-card">
+                    <div class="blog-date">April 25, 2026</div>
+                    <h3 class="blog-post-title">Just Me, Creating Stuff 🚀</h3>
+                    <div class="blog-content">
+                        <p>Hey! I’m Nabeel 👋</p>
+                        <p>A student at <strong>Krypton Public School, Moradabad</strong>, just trying to learn new things, build cool stuff, and enjoy the process.</p>
+                        <p>I’m really into creativity—like drawing, designing, and even making small games. It’s fun turning random ideas into something real. Sometimes it works, sometimes it doesn’t… but that’s part of the journey, right?</p>
+                        <p>I’ve been exploring things like art and basic game development (yeah, Scratch is actually fun 😄). It helps me think better, solve problems, and just be more creative overall.</p>
+                        <p>Not gonna lie, I’m still learning a lot. But that’s the best part—leveling up step by step. Every project I make teaches me something new, even the ones that totally fail 💀</p>
+                        <p>Being a student at <strong>Krypton Public School</strong> has helped me grow, learn, and stay motivated to try new things every day.</p>
+                        <p>My goal? Just keep improving, try new things, and maybe one day build something really big and awesome.</p>
+                        <p>This site is like my personal space on the internet where I’ll share what I create and what I learn along the way.</p>
+                        <p class="blog-footer">If you’re reading this… welcome to my journey ✨</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section resume-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">08 — Resume</span>
+                <h2 class="section-title">My formal <span class="gradient-text">curriculum</span></h2>
+            </div>
+            <div class="resume-paper">
+                <div class="resume-header">
+                    <div class="resume-header-info">
+                        <h1>Nabeel</h1>
+                        <p>Student (Class 7) | Beginner Programmer | Creative Learner</p>
+                        <div class="resume-meta">
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Moradabad, India</span>
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> nabeelhaque24@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-grid">
+                    <div class="resume-main">
+                        <section class="resume-sub">
+                            <h3>🎯 Objective</h3>
+                            <p>A curious and motivated Class 7 student with an interest in programming, creativity, and technology. Eager to learn coding skills, build simple projects, and improve problem-solving abilities.</p>
+                        </section>
+
+                        <section class="resume-sub">
+                            <h3>🏫 Education</h3>
+                            <div class="resume-item">
+                                <h4>Krypton Public School, Moradabad</h4>
+                                <span class="resume-date">Class 7 (Current)</span>
+                            </div>
+                        </section>
+
+                        <section class="resume-sub">
+                            <h3>💻 Skills</h3>
+                            <ul class="resume-list">
+                                <li>Basic Programming (Scratch / beginner level)</li>
+                                <li>Logical Thinking</li>
+                                <li>Problem Solving</li>
+                                <li>Basic Computer Skills</li>
+                                <li>Creativity</li>
+                            </ul>
+                        </section>
+
+                        <section class="resume-sub">
+                            <h3>📂 Projects</h3>
+                            <div class="resume-item">
+                                <h4>💻 Beginner Coding Projects</h4>
+                                <ul>
+                                    <li>Created simple projects using Scratch</li>
+                                    <li>Learned basic programming logic and structure</li>
+                                </ul>
+                            </div>
+                            <div class="resume-item">
+                                <h4>🎨 Creative Work</h4>
+                                <ul>
+                                    <li>Made sketches, posters, and designs</li>
+                                    <li>Expressed ideas through art</li>
+                                </ul>
+                            </div>
+                        </section>
+
+                        <section class="resume-sub">
+                            <h3>🚀 Experience</h3>
+                            <ul class="resume-list">
+                                <li>Helped classmates in computer work</li>
+                                <li>Participated in school tech/art activities</li>
+                            </ul>
+                        </section>
+
+                        <section class="resume-sub">
+                            <h3>🎓 Courses</h3>
+                            <div class="resume-item">
+                                <h4>Learning HTML & Web Development</h4>
+                                <p>Building a foundation in modern web technologies and design.</p>
+                            </div>
+                            <div class="resume-item">
+                                <h4>Exploring Programming Basics</h4>
+                                <p>Learning fundamental concepts and logic through beginner-friendly platforms.</p>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="resume-side">
+                        <section class="resume-sub">
+                            <h3>🛠️ Tech Stack</h3>
+                            <ul class="resume-tag-list">
+                                <li>HTML (Learning)</li>
+                                <li>Python</li>
+                                <li>Basic Computer Tools</li>
+                            </ul>
+                        </section>
+
+                        <section class="resume-sub">
+                            <h3>💡 Interests</h3>
+                            <ul class="resume-tag-list">
+                                <li>Programming</li>
+                                <li>Technology</li>
+                                <li>Drawing & Design</li>
+                                <li>Learning New Skills</li>
+                            </ul>
+                        </section>
+
+                        <section class="resume-sub">
+                            <h3>🤝 Soft Skills</h3>
+                            <ul class="resume-tag-list">
+                                <li>Communication</li>
+                                <li>Teamwork</li>
+                                <li>Creativity</li>
+                                <li>Quick Learner</li>
+                            </ul>
+                        </section>
+
+                        <section class="resume-sub">
+                            <h3>🌐 Languages</h3>
+                            <ul class="resume-tag-list">
+                                <li>English</li>
+                                <li>Hindi</li>
+                                <li>Urdu</li>
+                            </ul>
+                        </section>
+
+                        <section class="resume-sub">
+                            <h3>📞 Contact</h3>
+                            <ul class="resume-contact-list">
+                                <li><strong>Email:</strong> nabeelhaque24@gmail.com</li>
+                                <li><strong>Instagram:</strong> @nabeelhaque24</li>
+                            </ul>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">09 — Contact</span>
+                <h2 class="section-title">Let's <span class="gradient-text">connect</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="contact-desc">
+                        I'm always excited to connect with like-minded people, collaborate on projects, or just have a great conversation. Feel free to reach out!
+                    </p>
+                    <div class="contact-cards">
+                        <a href="mailto:nabeelhaque24@gmail.com" class="contact-card" style="text-decoration: none; color: inherit;">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">nabeelhaque24@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+917017024281" class="contact-card" style="text-decoration: none; color: inherit;">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+91 701 702 4281</span>
+                            </div>
+                        </a>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Moradabad, Uttar Pradesh, India</span>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">School</span>
+                                <span class="contact-value">Krypton Public School</span>
+                            </div>
+                        </div>
+                        <a href="https://instagram.com/nabeelhaque24" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-link">
+                            <div class="contact-icon instagram-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Instagram</span>
+                                <span class="contact-value">@nabeelhaque24</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Write your message..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a href="#hero" class="footer-logo">NH<span class="logo-dot">.</span></a>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#artworks">Artworks</a>
+                    <a href="#education">Education</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#blog">Blog</a>
+                    <a href="#resume">Resume</a>
+                    <a href="#contact">Contact</a>
+                    <a href="https://instagram.com/nabeelhaque24" target="_blank" rel="noopener noreferrer" class="footer-social">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        Instagram
+                    </a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nabeel Haque. All rights reserved.</p>
+                <p>Made with <span class="heart">♥</span> and passion</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Art Pop-up Modal -->
+    <div id="art-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+        <div id="modal-caption" class="modal-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
